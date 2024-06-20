@@ -1,0 +1,21 @@
+server:
+  port: 9099
+spring:
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: novel_database
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://${ip}:3306/honey2024?useSSL=false&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=UTF-8&serverTimezone=GMT%2b8
+    username: root
+    password: 123456
+
+mybatis-plus:
+  type-aliases-package: com.sqm.entity
+  global-config:
+    db-config:
+      id-type: auto # 全局id类型为自增长
+#  mapper-locations: "classpath*:/mapper/**/*.xml" # Mapper.xml文件地址，当前这个是默认值
+ip: localhost
