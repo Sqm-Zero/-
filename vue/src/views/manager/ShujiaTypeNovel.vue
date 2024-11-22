@@ -108,6 +108,7 @@ export default {
     flex: 1 1 220px;
     background-color: #fff;
     padding: 20px;
+    max-width: 250px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     border-radius: 10px;
     transition: transform 0.2s ease;
