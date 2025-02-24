@@ -33,7 +33,9 @@ public class UserServiceImpl extends ServiceImpl<UserMapper, User> implements Us
     public UserVO login(UserDTO userDTO) {
         // 1. 根据用户名查询用户
         User user = userMapper.selectByName(userDTO.getUsername());
-
+        if(user == null){
+            throw new RuntimeException("用户名或密码错误");
+        }
         // 2.生成token
         String token = TokenUtils.createToken(user.getId().toString(), user.getPassword());
 
